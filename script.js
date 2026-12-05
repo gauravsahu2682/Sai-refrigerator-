@@ -75,10 +75,9 @@ topButton.addEventListener("click", function() {
     });
 });
 
-// 5. WhatsApp Enquiry
-function sendWhatsApp() {
-    const phone = "91XXXXXXXXXX";
-    const message = encodeURIComponent(
+// 5. WhatsApp Enquiry 
+const BUSINESS_WHATSAPP = "919770655397";
+(
         "Hello SAI REFRIGERATOR, I need refrigerator repair service."
     );
 
