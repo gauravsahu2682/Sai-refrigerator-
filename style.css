@@ -1,0 +1,219 @@
+
+/* SAI REFRIGERATOR - PREMIUM BLACK & GOLD */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #0b0b0b;
+    color: #ffffff;
+}
+
+/* HEADER */
+header {
+    background: #080808;
+    padding: 25px 15px;
+    text-align: center;
+    border-bottom: 2px solid #d4af37;
+}
+
+header h1 {
+    color: #e5bd64;
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #cccccc;
+    margin-top: 8px;
+}
+
+/* NAVIGATION */
+nav {
+    background: #171717;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: #e5bd64;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(
+        135deg,
+        #27200f,
+        #111111,
+        #050505
+    );
+}
+
+.hero h2 {
+    color: #e5bd64;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #eeeeee;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    background: linear-gradient(
+        45deg,
+        #b8860b,
+        #f5d77a
+    );
+    color: #111111;
+    padding: 14px 28px;
+    margin: 20px 5px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px #d4af3780;
+}
+
+/* SECTIONS */
+section {
+    padding: 65px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #e5bd64;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+/* SERVICES */
+.services {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #181818;
+    border: 1px solid #a98532;
+    padding: 30px 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #f5d77a;
+    box-shadow: 0 8px 25px #d4af3730;
+}
+
+.card h3 {
+    color: #e5bd64;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.card p {
+    color: #cccccc;
+    line-height: 1.7;
+}
+
+/* ABOUT */
+.about {
+    background: #171717;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    color: #dddddd;
+}
+
+/* CONTACT */
+.contact {
+    background: #211c11;
+}
+
+.contact p {
+    line-height: 2;
+}
+
+/* FOOTER */
+footer {
+    background: #050505;
+    color: #d4af37;
+    padding: 30px 15px;
+    text-align: center;
+    border-top: 2px solid #d4af37;
+    line-height: 2;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 45px 15px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+}
